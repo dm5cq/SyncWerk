@@ -6,7 +6,7 @@ Dunkel als Standard, Hell und Hoher Kontrast, Sprachausgabe und vollständige Ta
 
 Idee und Prompt: **Stefan J. Kaiser DM5CQ / OE8KKS** · Umsetzung: Claude Opus 5.5 (Anthropic), 16.11.2026
 
-**Lizenz:** GNU GPL v3.0 – siehe `LICENSE`.
+**Lizenz:** PolyForm Noncommercial 1.0.0 (Dokumentation: CC BY-NC-SA 4.0) – kostenlos für nicht kommerzielle Nutzung, Verkauf und kommerzielle Nutzung nur mit schriftlicher Erlaubnis. Siehe `LICENSE`. Fassungen vor dem 26.11.2026 standen unter der GNU GPL v3.
 
 ## Download
 Die fertige `SyncWerk.exe` und die Kurzanleitung liegen unter **Releases** (rechts auf der GitHub-Seite).

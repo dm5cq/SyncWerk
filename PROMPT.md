@@ -54,7 +54,7 @@ mitgeben.
 > findest du SyncWerk jetzt auf GitHub und passe es so? · ja (Release anlegen) · leg los und richte alles her
 
 Ergebnis: Repo `dm5cq/SyncWerk` aufgeräumt (nur noch Quellcode im Hauptverzeichnis, `.gitignore`,
-`.bat` mit CRLF), Lizenz GPL-3.0 im Info-Fenster, automatischer Release-Build per GitHub Actions,
+`.bat` mit CRLF), Lizenz PolyForm Noncommercial 1.0.0 im Info-Fenster, automatischer Release-Build per GitHub Actions,
 Release **v2.2** mit `SyncWerk.exe` + Kurzanleitung veröffentlicht.
 
 ---
